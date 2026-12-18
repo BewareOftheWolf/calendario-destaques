@@ -1,0 +1,43 @@
+name: Destaques do LinkedIn
+
+# Lê os posts das páginas do grupo pela API oficial do LinkedIn e publica destaques.json.
+# 4 corridas por dia (UTC), fora da hora certa, que é quando o GitHub está mais carregado.
+on:
+  schedule:
+    - cron: "17 5,10,14,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: destaques
+  cancel-in-progress: false
+
+jobs:
+  destaques:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler os posts e montar o ficheiro
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_CLIENT_ID: ${{ secrets.LINKEDIN_CLIENT_ID }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
+          LINKEDIN_TOKEN_EXPIRA: ${{ vars.LINKEDIN_TOKEN_EXPIRA }}
+        run: python3 robo_linkedin.py
+
+      - name: Publicar se mudou
+        run: |
+          git config user.name "robo-destaques"
+          git config user.email "robo-destaques@users.noreply.github.com"
+          git add destaques.json estado.json
+          if git diff --cached --quiet; then
+            echo "Nada para publicar."
+          else
+            git commit -m "Destaques actualizados"
+            git push
+          fi
