@@ -1,0 +1,30 @@
+{
+ "nota": "Paginas LinkedIn lidas pelo robo. org_id e opcional: sem ele o robo procura a pagina pelo nome (vanity).",
+ "paginas": [
+  {
+   "marca": "EURONETE",
+   "vanity": "euronete",
+   "org_id": null
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "vanity": "lankhorst-ropes",
+   "org_id": null
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "vanity": "lankhorst-offshore",
+   "org_id": null
+  },
+  {
+   "marca": "LANKHORST YARNS",
+   "vanity": "lankhorst-yarns",
+   "org_id": null
+  },
+  {
+   "marca": "WIRECO",
+   "vanity": "wireco",
+   "org_id": null
+  }
+ ]
+}

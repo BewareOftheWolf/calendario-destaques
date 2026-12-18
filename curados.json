@@ -1,0 +1,361 @@
+{
+ "nota": "Cartoes escritos a mao (texto literal dos posts). O robo junta-lhes os posts publicados depois de posts_ate.",
+ "posts_ate": "2026-12-18",
+ "destaques": [
+  {
+   "marca": "EURONETE",
+   "categoria": "FIBER ROPES",
+   "titulo": "Meet Lankofix",
+   "texto": "The newest addition to the Euronete portfolio: a 12-strand braided rope engineered from high-tenacity fibres.",
+   "arte": "trança",
+   "cor": [
+    43,
+    181,
+    160
+   ],
+   "quando": "Aug 2026",
+   "url": "https://www.linkedin.com/posts/euronete_norfishing2026-lankofix-euronete-activity-7489974973797777408-U0S8"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "FIBER ROPES",
+   "titulo": "Built to perform",
+   "texto": "Excellent abrasion, UV and chemical resistance, low stretch, zero water absorption and outstanding handling.",
+   "arte": "trança",
+   "cor": [
+    64,
+    160,
+    220
+   ],
+   "quando": "Aug 2026",
+   "url": "https://www.linkedin.com/posts/euronete_norfishing2026-lankofix-euronete-activity-7489974973797777408-U0S8"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "FISHING NETS",
+   "titulo": "Fishing nets and fishing gear",
+   "texto": "Solutions designed for bottom trawling, pelagic trawling, seining, and aquaculture applications.",
+   "arte": "rede",
+   "cor": [
+    46,
+    150,
+    214
+   ],
+   "quando": "May 2026",
+   "url": "https://www.linkedin.com/posts/euronete_navalia2026-wireco-euronete-activity-7463230854291705856-VHGc"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "WIRE ROPES",
+   "titulo": "Wire and fiber ropes",
+   "texto": "From fishing nets and advanced fishing gear to high-performance wire and fiber ropes.",
+   "arte": "cabo",
+   "cor": [
+    150,
+    168,
+    186
+   ],
+   "quando": "May 2026",
+   "url": "https://www.linkedin.com/posts/euronete_wireco-at-navalia-2026-activity-7464664077496406017-nOmx"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "EVENTS",
+   "titulo": "Nor-Fishing 2026, Trondheim",
+   "texto": "Three days, visitors from more than 60 countries, and a stand that barely had a quiet moment.",
+   "arte": "globo",
+   "cor": [
+    246,
+    188,
+    62
+   ],
+   "quando": "Aug 2026",
+   "mostrar_ate": "2026-08-20",
+   "url": "https://www.linkedin.com/posts/euronete_ropes-netting-fishing-activity-7498049424716140546-N7dq"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "EVENTS",
+   "titulo": "INFOFISH Bangkok",
+   "texto": "Stand 19 has been buzzing since day one at INFOFISH Bangkok.",
+   "arte": "globo",
+   "cor": [
+    240,
+    140,
+    80
+   ],
+   "quando": "Sep 2026",
+   "mostrar_ate": "2026-09-16",
+   "url": "https://www.linkedin.com/posts/euronete_stand-19-has-been-buzzing-since-day-one-at-activity-7505585261179891712-YqN1"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "CUSTOMERS",
+   "titulo": "70 years of C.I.V. Den Oever",
+   "texto": "A customer of Euronete and Oliveira since their foundations: a partnership built on decades of trust.",
+   "arte": "elos",
+   "cor": [
+    232,
+    110,
+    110
+   ],
+   "quando": "Sep 2026",
+   "url": "https://www.linkedin.com/posts/euronete_%F0%9D%9F%B3%F0%9D%9F%AC-%F0%9D%98%86%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%96%F0%9D%97%9C%F0%9D%97%A9-%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%BB-%F0%9D%97%A2%F0%9D%97%B2%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BF-activity-7506731545026760704-sSe7"
+  },
+  {
+   "marca": "EURONETE",
+   "categoria": "COMMUNITY",
+   "titulo": "World Fisheries Day, 21 November",
+   "texto": "Behind every catch, there is a community, a livelihood, and an industry that plays an essential role in feeding the world.",
+   "arte": "ondas",
+   "cor": [
+    64,
+    206,
+    136
+   ],
+   "quando": "Nov 2026",
+   "mostrar_de": "2026-11-07",
+   "mostrar_ate": "2026-11-21",
+   "url": "https://www.linkedin.com/posts/euronete_worldfisheriesday-fishingindustry-fishing-activity-7529514326131494914-Sty-"
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "categoria": "MOORING",
+   "titulo": "Lanko®line 3XR",
+   "texto": "The safest rope is the one your crew never has to think about: reduced recoil risk, built into the rope itself.",
+   "arte": "torcida",
+   "cor": [
+    90,
+    170,
+    240
+   ],
+   "quando": "Dec 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-ropes_lankoline3xr-mooringsafety-tankers-activity-7536404191271911425-kI8h"
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "categoria": "MOORING",
+   "titulo": "Short port stays. Tight turnarounds.",
+   "texto": "EUROFLOAT® PREMIUM, EUROFLEX® and STRONGLINE™ for demanding dry cargo operations.",
+   "arte": "torcida",
+   "cor": [
+    246,
+    188,
+    62
+   ],
+   "quando": "Dec 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-ropes_drycargo-bulkcarriers-containervessels-activity-7539302531307372545--bXq"
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "categoria": "CRUISE",
+   "titulo": "Mooring lines for cruise ships",
+   "texto": "Besides safety and durability, the mooring lines are an integral part of the vessel aesthetics.",
+   "arte": "torcida",
+   "cor": [
+    190,
+    150,
+    250
+   ],
+   "quando": "Dec 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-ropes_on-a-cruise-ship-besides-safety-and-durability-activity-7533817730550927360-jlmW"
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "categoria": "WIRE ROPES",
+   "titulo": "Lanko®four",
+   "texto": "A 4-strand, non-rotating hoisting wire for ship cranes, galvanized and lubricated.",
+   "arte": "cabo",
+   "cor": [
+    176,
+    190,
+    204
+   ],
+   "quando": "Nov 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-ropes_steelwirerope-lankofour-shipcranes-activity-7528011929894764544-Yuht"
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "categoria": "LNG",
+   "titulo": "Reliable LNG mooring",
+   "texto": "From LANKO®FORCE and LANKO®LINE to LANKO®LINE 3XR and EUROFLEX® Mooring Tails.",
+   "arte": "torcida",
+   "cor": [
+    64,
+    206,
+    136
+   ],
+   "quando": "Nov 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-ropes_lng-rope-solutions-activity-7530959993504870402-dthU"
+  },
+  {
+   "marca": "LANKHORST ROPES",
+   "categoria": "EVENTS",
+   "titulo": "LNG Shipping & Terminals 2026, London",
+   "texto": "Mohamed Dawoud presented “Controlling the snap: managing kinetic energy in gas carrier mooring”.",
+   "arte": "globo",
+   "cor": [
+    120,
+    200,
+    230
+   ],
+   "quando": "Oct 2026",
+   "mostrar_ate": "2026-10-14",
+   "url": "https://www.linkedin.com/posts/lankhorst-ropes_lngshippingconference-maritime-mooringsafety-activity-7516410289987272705-tzTI"
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "categoria": "SUBSEA",
+   "titulo": "Anti-VIV fairings",
+   "texto": "Lankhorst Fairings suppress vortex-induced vibrations by over 90%. More than 20 km supplied since 2011.",
+   "arte": "vortice",
+   "cor": [
+    46,
+    190,
+    214
+   ],
+   "quando": "Dec 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-offshore_vivsuppression-vivfairings-offshoreengineering-activity-7536056615352020992-gvLE"
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "categoria": "SUBSEA",
+   "titulo": "100+ km of proven subsea protection",
+   "texto": "UraGUARD since 2006, with installations at water depths of up to 3,000 metres.",
+   "arte": "escudo",
+   "cor": [
+    255,
+    170,
+    60
+   ],
+   "quando": "Aug 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-offshore_uraguard-cableprotection-subseaprotection-activity-7498733569863774208-g4ZI"
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "categoria": "OFFSHORE",
+   "titulo": "Umm Shaif, Abu Dhabi",
+   "texto": "Proven Piggyback Blocks for the first offshore oil field discovered in Abu Dhabi's waters, in 1958.",
+   "arte": "globo",
+   "cor": [
+    240,
+    200,
+    90
+   ],
+   "quando": "Oct 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-offshore_adipec2026-lankhorstoffshore-offshoreenergy-activity-7521579131570941952-kkBy"
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "categoria": "OFFSHORE WIND",
+   "titulo": "Sustainable monopile transport",
+   "texto": "Steel-reinforced polymer beams made from recycled plastic, replacing traditional wooden supports, for 54 monopiles.",
+   "arte": "ondas",
+   "cor": [
+    90,
+    200,
+    240
+   ],
+   "quando": "Sep 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-offshore_sustainable-monopile-transport-for-major-activity-7506336226380140544-49v8"
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "categoria": "OFFSHORE",
+   "titulo": "FixFlex Pipe Carriers",
+   "texto": "Manufactured from high-grade recycled polymer: corrosion-free, reusable and modular.",
+   "arte": "tubos",
+   "cor": [
+    170,
+    186,
+    200
+   ],
+   "quando": "Jul 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-offshore_lankhorst-fixflex-pipecarriers-activity-7479787514522849281-78qY"
+  },
+  {
+   "marca": "LANKHORST OFFSHORE",
+   "categoria": "RENEWABLES",
+   "titulo": "CHPE, New York City",
+   "texto": "A custom-engineered Cable Protection System for New York City’s clean energy infrastructure.",
+   "arte": "escudo",
+   "cor": [
+    100,
+    210,
+    150
+   ],
+   "quando": "Jun 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-offshore_chpe-cableprotection-offshore-activity-7472998662260994048-fpUr"
+  },
+  {
+   "marca": "LANKHORST YARNS",
+   "categoria": "HORTICULTURE",
+   "titulo": "Elite Bio Twine",
+   "texto": "A certified industrially compostable PLA twine that keeps its strength through a full greenhouse campaign.",
+   "arte": "folha",
+   "cor": [
+    120,
+    210,
+    110
+   ],
+   "quando": "Jul 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-yarns_elitebiotwine-pla-greenhousetech-activity-7483153356660666368--Xdq"
+  },
+  {
+   "marca": "LANKHORST YARNS",
+   "categoria": "OEM",
+   "titulo": "Your brand. Our expertise.",
+   "texto": "From our first TipTop® products in 1973 to today’s polywires, polyropes, polytapes and polybraids.",
+   "arte": "cerca",
+   "cor": [
+    246,
+    188,
+    62
+   ],
+   "quando": "Sep 2026",
+   "url": "https://www.linkedin.com/posts/lankhorst-yarns_lankhorst-oem-privatelabel-activity-7510608543226519554-8g4m"
+  },
+  {
+   "marca": "WIRECO",
+   "categoria": "AWARDS",
+   "titulo": "2026 AWRF Technical Excellence Award",
+   "texto": "Congratulations to Tim Klein, Crane Principal Engineer at WireCo!",
+   "arte": "estrela",
+   "cor": [
+    246,
+    200,
+    70
+   ],
+   "quando": "Dec 2026",
+   "url": "https://www.linkedin.com/posts/wireco_wireco-awrf-wirerope-activity-7538268683287310336-nyYO"
+  },
+  {
+   "marca": "WIRECO",
+   "categoria": "STEEL INDUSTRY",
+   "titulo": "Coil storage from recycled plastic",
+   "texto": "The world’s first coil storage block made from recycled plastic (1981). More than 50 million kg of plastic waste repurposed.",
+   "arte": "bobina",
+   "cor": [
+    170,
+    186,
+    200
+   ],
+   "quando": "Nov 2026",
+   "url": "https://www.linkedin.com/posts/wireco_wireco-lankhorstengineeredproducts-klp-activity-7526678162592714754-Z0SC"
+  },
+  {
+   "marca": "WIRECO",
+   "categoria": "WIRECO GROUP",
+   "titulo": "Cordage Institute",
+   "texto": "David Rowatt, Chief Technical Officer at WireCo WorldGroup, appointed to the Cordage Institute Board of Directors.",
+   "arte": "torcida",
+   "cor": [
+    163,
+    198,
+    68
+   ],
+   "quando": "Aug 2026",
+   "url": "https://www.linkedin.com/posts/euronete_wireco-cordageinstitute-ropeindustry-activity-7499052609622728704-3XuV"
+  }
+ ]
+}
